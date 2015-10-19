@@ -14,7 +14,7 @@ Once you have installed virtualenvwrapper, activate one, so that all dependencie
 
 ---
 
-##### Before the development
+### Before the development
 
 #### Cloning repositories
 
