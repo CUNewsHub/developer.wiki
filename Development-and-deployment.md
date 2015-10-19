@@ -8,6 +8,13 @@ It doesn't matter if you are only working on front-end or only on back-end, it i
 
 It is common sense to set up a virtualenvironment when workin with python, so that the packages installed for this project don't crash with other packages (which may have different releases). Installing virtualenvironment using `virtualenvwrapper` is quite straightforward, just follow the guide [found on this website](https://virtualenvwrapper.readthedocs.org/en/latest/)
 
+#### Cloning repositories
+
+All of the members have read access to all of the repositories found under CUNewsHub organization. 
+
+**First step**: create a new directory somewhere in your directory structure. Go into your directory in a terminal and clone the three repositories by the commands: 
+``
+
 ##### Capistrano
 +
 +Capistrano is a automated deployment tool, which we will be using to deploy the project to the webfaction server. It's written in ruby, but its fully compatible to deploy any project, written in any language.
