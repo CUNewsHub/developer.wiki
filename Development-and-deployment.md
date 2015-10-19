@@ -2,7 +2,13 @@
 
 This is a step-by-step guide about how to create a local instance of the project, and how to develop and deploy it to the main server [found at newshub.webfactional.com](newshub.webfactional.com)
 
-+##### Capistrano
+It doesn't matter if you are only working on front-end or only on back-end, it is still advised to install a local instance of the whole project containing both back- and front-end.
+
+##### Setting up a python virtualenvironment
+
+It is common sense to set up a virtualenvironment when workin with python, so that the packages installed for this project don't crash with other packages (which may have different releases). Installing virtualenvironment using `virtualenvwrapper` is quite straightforward, just follow the guide [found on this website](https://virtualenvwrapper.readthedocs.org/en/latest/)
+
+##### Capistrano
 +
 +Capistrano is a automated deployment tool, which we will be using to deploy the project to the webfaction server. It's written in ruby, but its fully compatible to deploy any project, written in any language.
 +More info [here](http://capistranorb.com/).
