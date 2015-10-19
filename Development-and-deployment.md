@@ -49,4 +49,8 @@ In case you have ruby 1.9 or lower (which is the usual case), you first need to 
 
 The following list shows how the development process should be done:
 
-1. 
+1. Create some changes to any repositories locally.
+2. Test whether the changes made work as they supposed to.
+3. Push the changes onto GitHub.
+4. Run the deployment commands:
+
