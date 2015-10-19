@@ -68,6 +68,11 @@ You can install capistrano using the command `gem install capistrano`. You might
 In case you have ruby 1.9 or lower (which is the usual case), you first need to install net-ssh 2.9 using the command `gem install net-ssh -v 2.9`. Again, you might need to use `sudo`
 
 ---
+### Starting the application
+
+To start the application (provided that all the above steps were completed correctly) is quite easy. Go into the `back-end` directory, and run the command `./manage.py runserver`. This will start a server at localhost with port 8000. So the site can be accessed via http://localhost:8000
+
+---
 
 ### Development process
 
