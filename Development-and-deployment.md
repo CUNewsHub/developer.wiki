@@ -32,6 +32,30 @@ All of the members have read access to all of the repositories found under CUNew
 
 **Second step**: Now, you need to install the dependencies of the project. To do so, `cd` into `developer` and type the following command into the terminal: `pip install -r dependencies.txt`. ***Don't forget to switch on the virtualenvironment before running this command.***
 
+#### Setting up MySQL
+
+After you cloned all the repositories, and installed the dependencies, its time to install MySQL a RDBS which the site is using to store data. A step-by-step guide on how to install MySQL on ubuntu can be found [here](https://www.linode.com/docs/databases/mysql/how-to-install-mysql-on-ubuntu-14-04)
+
+After installation, you will need to create a database:
+
+1.  Start MySQL console with root user: `mysql -u <username> -p`
+2.  Create the database inside the MySQL console using `CREATE DATABASE <db_name>;`.
+
+After these commands a database named <db_name> should be created.
+
+#### Filling in secret_data.py
+
+After MySQL is set up, and the DB is created, its time to fill in some settings variables.
+
+1.  Create a `secret_data.py` file under `back-end/src/`
+2.  There are five variables required
+    * `SECRET_KEY`: this can be any string really, for development. In production its important for security. [More info on Django's official documentation](https://docs.djangoproject.com/en/1.8/ref/settings/#secret-key)
+    * `DEBUG = True` (this should be set true in development)
+    * `DEVELOPMENT = True`
+    * `MYSQL_USER`: this should be the (root) user with which the DB can be accessed
+    * `MYSQL_PASSWORD`: the password of the DB user
+    * `MYSQL_DB`: the name of the DB created before
+
 #### Capistrano
 
 Capistrano is a automated deployment tool, which we will be using to deploy the project to the webfaction server. It's written in ruby, but its fully compatible to deploy any project, written in any language.
