@@ -8,6 +8,8 @@ It doesn't matter if you are only working on front-end or only on back-end, it i
 
 It is common sense to set up a virtualenvironment when workin with python, so that the packages installed for this project don't crash with other packages (which may have different releases). Installing virtualenvironment using `virtualenvwrapper` is quite straightforward, just follow the guide [found on this website](https://virtualenvwrapper.readthedocs.org/en/latest/)
 
+Once you have installed virtualenvwrapper, activate one, so that all dependencies from now on will be installed there. Also, don't forget to start it up every time you start developing.
+
 #### Cloning repositories
 
 All of the members have read access to all of the repositories found under CUNewsHub organization. 
@@ -21,6 +23,8 @@ All of the members have read access to all of the repositories found under CUNew
 `git clone git@github.com:CUNewsHub/developer.git`
 
 **IMPORTANT**: you need to have a ssh-key set up for your account to be able to clone the above repositories. To set up a ssh-key [visit this tutorial](https://help.github.com/articles/generating-ssh-keys/)
+
+**Second step**: Now, you need to install the dependencies of the project. To do so, `cd` into `developer` and type the following command into the terminal: `pip install -r dependencies.txt`. ***Don't forget to switch on the virtualenvironment before running this command.***
 
 #### Capistrano
 
