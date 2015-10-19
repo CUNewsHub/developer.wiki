@@ -45,3 +45,8 @@ In case you have ruby 1.9 or lower (which is the usual case), you first need to 
 
 ---
 
+### Development process
+
+The following list shows how the development process should be done:
+
+1. 
