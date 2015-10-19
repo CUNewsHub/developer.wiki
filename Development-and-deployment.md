@@ -8,12 +8,19 @@ It doesn't matter if you are only working on front-end or only on back-end, it i
 
 It is common sense to set up a virtualenvironment when workin with python, so that the packages installed for this project don't crash with other packages (which may have different releases). Installing virtualenvironment using `virtualenvwrapper` is quite straightforward, just follow the guide [found on this website](https://virtualenvwrapper.readthedocs.org/en/latest/)
 
-#### Cloning repositories
+##### Cloning repositories
 
 All of the members have read access to all of the repositories found under CUNewsHub organization. 
 
-**First step**: create a new directory somewhere in your directory structure. Go into your directory in a terminal and clone the three repositories by the commands: 
-``
+**First step**: create a new directory somewhere in your directory structure. Go into your directory in a terminal and clone the three repositories by the commands:
+ 
+`git clone git@github.com:CUNewsHub/front-end.git`
+
+`git clone git@github.com:CUNewsHub/back-end.git`
+
+`git clone git@github.com:CUNewsHub/developer.git`
+
+**IMPORTANT**: you need to have a ssh-key set up for your account to be able to clone the above repositories. To set up a ssh-key [visit this tutorial](https://help.github.com/articles/generating-ssh-keys/)
 
 ##### Capistrano
 +
