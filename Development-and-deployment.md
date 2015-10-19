@@ -4,11 +4,17 @@ This is a step-by-step guide about how to create a local instance of the project
 
 It doesn't matter if you are only working on front-end or only on back-end, it is still advised to install a local instance of the whole project containing both back- and front-end.
 
+---
+
 #### Setting up a python virtualenvironment
 
 It is common sense to set up a virtualenvironment when workin with python, so that the packages installed for this project don't crash with other packages (which may have different releases). Installing virtualenvironment using `virtualenvwrapper` is quite straightforward, just follow the guide [found on this website](https://virtualenvwrapper.readthedocs.org/en/latest/)
 
 Once you have installed virtualenvwrapper, activate one, so that all dependencies from now on will be installed there. Also, don't forget to start it up every time you start developing.
+
+---
+
+##### Before the development
 
 #### Cloning repositories
 
@@ -36,3 +42,6 @@ More info [here](http://capistranorb.com/).
 You can install capistrano using the command `gem install capistrano`. You might need to use `sudo gem install capistrano` as the installation directory might have root privileges. 
 
 In case you have ruby 1.9 or lower (which is the usual case), you first need to install net-ssh 2.9 using the command `gem install net-ssh -v 2.9`. Again, you might need to use `sudo`
+
+---
+
