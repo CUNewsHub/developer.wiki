@@ -20,7 +20,7 @@ Once you have installed virtualenvwrapper, activate one, so that all dependencie
 
 All of the members have read access to all of the repositories found under CUNewsHub organization. 
 
-**First step**: create a new directory somewhere in your directory structure. Go into your directory in a terminal and clone the three repositories by the commands:
+**First step**: create a new directory somewhere in your directory structure. Go into your directory using a terminal and clone the three repositories by the commands:
  
 `git clone git@github.com:CUNewsHub/front-end.git`
 
