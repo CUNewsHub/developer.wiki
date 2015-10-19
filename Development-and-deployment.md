@@ -49,8 +49,17 @@ In case you have ruby 1.9 or lower (which is the usual case), you first need to 
 
 The following list shows how the development process should be done:
 
-1. Create some changes to any repositories locally.
-2. Test whether the changes made work as they supposed to.
-3. Push the changes onto GitHub.
-4. Run the deployment commands:
+1.  Create some changes to any repositories locally.
+2.  Test whether the changes made work as they supposed to.
+3.  Push the changes onto GitHub.
+4.  Run the deployment commands:
+    * Go `cd` into `developer`
+    * Run `cap fe-staging deploy` in order to deploy the current master branch of front-end repo to newshub.webfactional.com
+    * Run `cap be-staging deploy` in order to deploy the current master branch of back-end repo to newshub.webfactional.com
+5.  Test the changes on the online server
+6.  Deploy the changes to the production server
+
+**Notes**: 
+-  There is no production server set up yet, as we are really early in the project.
+-  Using the automated deployment commands, are only set up to deploy the master branches of each repository. Each time a change is proposed, a new branch should be created, and once the change is done, a pull-request should be made. This way, it is ensured that the master branch stays 'clean' in other words with lower probability of containing bugs.
 
