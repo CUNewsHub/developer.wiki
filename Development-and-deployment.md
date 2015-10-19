@@ -27,7 +27,7 @@ All of the members have read access to all of the repositories found under CUNew
 Capistrano is a automated deployment tool, which we will be using to deploy the project to the webfaction server. It's written in ruby, but its fully compatible to deploy any project, written in any language.
 More info [here](http://capistranorb.com/).
 
-##### Installing Capistrano
+#### Installing Capistrano
 
 You can install capistrano using the command `gem install capistrano`. You might need to use `sudo gem install capistrano` as the installation directory might have root privileges. 
 
