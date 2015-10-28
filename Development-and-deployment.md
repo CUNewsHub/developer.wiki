@@ -30,7 +30,10 @@ All of the members have read access to all of the repositories found under CUNew
 
 **IMPORTANT**: you need to have a ssh-key set up for your account to be able to clone the above repositories. To set up a ssh-key [visit this tutorial](https://help.github.com/articles/generating-ssh-keys/)
 
-**Second step**: Now, you need to install the dependencies of the project. To do so, `cd` into `developer` and type the following command into the terminal: `pip install -r dependencies.txt`. ***Don't forget to switch on the virtualenvironment before running this command.***
+**Second step**: Now, you need to install the dependencies of the project. To do so, `cd` into `back-end` and type the following command into the terminal: `pip install -r dependencies.txt`. ***Don't forget to switch on the virtualenvironment before running this command.***
+
+**Third step**: create a new directory inside called `static-only` inside `front-end`. This will only be used in development. Basically, this directory is responsible for serving the static files in development, django will collect all the static files from all projects here. To collect the staticfiles, you need to run the following command: `./manage.py collectstatic` inside the `back-end` directory.
+More info about this can be found here
 
 #### Setting up MySQL
 
